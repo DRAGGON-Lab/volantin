@@ -1,0 +1,226 @@
+{
+  "$defs": {
+    "AnnotatedFeature": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Id",
+          "type": "string"
+        },
+        "sequence": {
+          "pattern": "^[ACGTacgt]+$",
+          "title": "Sequence",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        },
+        "keywords": {
+          "anyOf": [
+            {
+              "items": {
+                "minLength": 1,
+                "pattern": "\\S",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Keywords"
+        }
+      },
+      "required": [
+        "id",
+        "sequence"
+      ],
+      "title": "AnnotatedFeature",
+      "type": "object"
+    },
+    "FeatureDefinition": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Id",
+          "type": "string"
+        },
+        "sequence": {
+          "pattern": "^[ACGTacgt]+$",
+          "title": "Sequence",
+          "type": "string"
+        },
+        "name": {
+          "anyOf": [
+            {
+              "minLength": 1,
+              "pattern": "\\S",
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Name"
+        }
+      },
+      "required": [
+        "id",
+        "sequence"
+      ],
+      "title": "FeatureDefinition",
+      "type": "object"
+    },
+    "Input": {
+      "additionalProperties": false,
+      "properties": {
+        "path": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "title": "Path",
+          "type": "string"
+        }
+      },
+      "required": [
+        "path"
+      ],
+      "title": "Input",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source": {
+      "anyOf": [
+        {
+          "format": "uri",
+          "maxLength": 2083,
+          "minLength": 1,
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Source"
+    },
+    "input": {
+      "$ref": "#/$defs/Input"
+    },
+    "restriction_enzymes": {
+      "items": {
+        "minLength": 1,
+        "pattern": "\\S",
+        "type": "string"
+      },
+      "title": "Restriction Enzymes",
+      "type": "array"
+    },
+    "fusion_sites": {
+      "items": {
+        "$ref": "#/$defs/FeatureDefinition"
+      },
+      "title": "Fusion Sites",
+      "type": "array"
+    },
+    "roles": {
+      "anyOf": [
+        {
+          "patternProperties": {
+            "\\S": {
+              "items": {
+                "maxItems": 2,
+                "minItems": 2,
+                "prefixItems": [
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  },
+                  {
+                    "minLength": 1,
+                    "pattern": "\\S",
+                    "type": "string"
+                  }
+                ],
+                "type": "array"
+              },
+              "type": "array"
+            }
+          },
+          "propertyNames": {
+            "minLength": 1
+          },
+          "type": "object"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Roles"
+    },
+    "antibiotic_resistances": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/AnnotatedFeature"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Antibiotic Resistances"
+    },
+    "origins_of_replication": {
+      "anyOf": [
+        {
+          "items": {
+            "$ref": "#/$defs/AnnotatedFeature"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Origins Of Replication"
+    }
+  },
+  "required": [
+    "schema_version",
+    "input",
+    "restriction_enzymes",
+    "fusion_sites"
+  ],
+  "title": "KitConstraints",
+  "type": "object"
+}
