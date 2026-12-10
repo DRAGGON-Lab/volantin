@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "source": "https://www.addgene.org/kits/densmore-cidar-moclo/",
+  "input": {
+    "path": "../../../DNA_Sequences/CIDAR_MoClo"
+  },
+  "restriction_enzymes": ["BsaI", "BbsI"],
+  "fusion_sites": [
+    {
+      "id": "A",
+      "sequence": "GGAG"
+    },
+    {
+      "id": "B",
+      "sequence": "TACT"
+    },
+    {
+      "id": "C",
+      "sequence": "AATG"
+    },
+    {
+      "id": "D",
+      "sequence": "AGGT"
+    },
+    {
+      "id": "E",
+      "sequence": "GCTT"
+    },
+    {
+      "id": "F",
+      "sequence": "CGCT"
+    },
+    {
+      "id": "G",
+      "sequence": "TGCC"
+    },
+    {
+      "id": "H",
+      "sequence": "ACTA"
+    }
+  ],
+  "roles": {
+    "promoter": [
+      ["A", "B"],
+      ["E", "B"],
+      ["F", "B"],
+      ["G", "B"]
+    ],
+    "ribosome_binding_site": [["B","C"]],
+    "coding_sequence": [["C","D"]],
+    "terminator": [
+      ["D", "E"],
+      ["D", "F"],
+      ["D", "G"],
+      ["D", "H"]
+    ]
+  },
+  "antibiotic_resistances": [
+    {
+      "id": "AmpR",
+      "sequence": "atgagtattcaacatttccgtgtcgcccttattcccttttttgcggcattttgccttcctgtttttgctcacccagaaacgctggtgaaagtaaaagatgctgaagatcagttgggtgcacgagtgggttacatcgaactggatctcaacagcggtaagatccttgagagttttcgccccgaagaacgttttccaatgatgagcacttttaaagttctgctatgtggcgcggtattatcccgtattgacgccgggcaagagcaactcggtcgccgcatacactattctcagaatgacttggttgagtactcaccagtcacagaaaagcatcttacggatggcatgacagtaagagaattatgcagtgctgccataaccatgagtgataacactgcggccaacttacttctgacaacgatcggaggaccgaaggagctaaccgcttttttgcacaacatgggggatcatgtaactcgccttgatcgttgggaaccggagctgaatgaagccataccaaacgacgagcgtgacaccacgatgcctgtagcaatggcaacaacgttgcgcaaactattaactggcgaactacttactctagcttcccggcaacaattaatagactggatggaggcggataaagttgcaggaccacttctgcgctcggcccttccggctggctggtttattgctgataaatctggagccggtgagcgtgggtcgcgcggtatcattgcagcactggggccagatggtaagccctcccgtatcgtagttatctacacgacggggagtcaggcaactatggatgaacgaaatagacagatcgctgagataggtgcctcactgattaagcattggtaa",
+      "name": "Ampicillin Resistance",
+      "keywords": ["amp"]
+    },
+    {
+      "id": "KanR",
+      "sequence": "atgagccatattcaacgggaaacgtcttgctccaggccgcgattaaattccaacatggatgctgatttatatgggtataaatgggctcgcgataatgtcgggcaatcaggtgcgacaatctatcgattgtatgggaagcccgatgcgccagagttgtttctgaaacatggcaaaggtagcgttgccaatgatgttacagatgagatggtcagactaaactggctgacggaatttatgcctcttccgaccatcaagcattttatccgtactcctgatgatgcatggttactcaccactgcgatccccgggaaaacagcattccaggtattagaagaatatcctgattcaggtgaaaatattgttgatgcgctggcagtgttcctgcgccggttgcattcgattcctgtttgtaattgtccttttaacagcgatcgcgtatttcgtctcgctcaggcgcaatcacgaatgaataacggtttggttgatgcgagtgattttgatgacgagcgtaatggctggcctgttgaacaagtctggaaagaaatgcataagcttttgccattctcaccggattcagtcgtcactcatggtgatttctcacttgataaccttatttttgacgaggggaaattaataggttgtattgatgttggacgagtcggaatcgcagaccgataccaggatcttgccatcctatggaactgcctcggtgagttttctccttcattacagaaacggctttttcaaaaatatggtattgataatcctgatatgaataaattgcagtttcatttgatgctcgatgagtttttctaa",
+      "name": "Kanamycin Resistance",
+      "keywords": ["kan"]
+    }
+
+  ],
+  "origins_of_replication": [
+    {
+      "id": "pBR322ori-F",
+      "sequence": "tttccacaggctccgcccccctgacgagcatcacaaaaatcgacgctcaagtcagaggtggcgaaacccgacaggactataaagataccaggcgtttccccctggaagctccctcgtgcgctctcctgttccgaccctgccgcttaccggatacctgtccgcctttctcccttcgggaagcgtggcgctttctcatagctcacgctgtaggtatctcagttcggtgtaggtcgttcgctccaagctgggctgtgtgcacgaaccccccgttcagcccgaccgctgcgccttatccggtaactatcgtcttgagtccaacccggtaagacacgacttatcgccactggcagcagccactggtaacaggattagcagagcgaggtatgtaggcggtgctacagagttcttgaagtggtggcctaactacggctacactagaagaacagtatttggtatctgcgctctgctgaagccagttaccttcggaaaaagagttggtagctcttgatccggcaaacaaaccaccgctggtagcggtggtttttttgtttgcaagcagcagattacgcgcagaaaaaaaggatctcaa",
+      "name": "Origin of replication pBR322ori-F",
+      "keywords": ["ori"]
+    }
+  ]
+}
