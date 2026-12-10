@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "source": "https://example.invalid/synthetic-kit",
+  "input": {
+    "path": "./example-records"
+  },
+  "restriction_enzymes": [
+    "EXAMPLE_ENZYME_NAME"
+  ],
+  "fusion_sites": [
+    {
+      "id": "example_left",
+      "sequence": "A",
+      "name": "Example left feature"
+    },
+    {
+      "id": "example_right",
+      "sequence": "C",
+      "name": "Example right feature"
+    }
+  ],
+  "roles": {
+    "promoter": [["example_left", "example_right"]],
+    "ribosome_binding_site": [["example_left", "example_right"]],
+    "coding_sequence": [["example_left", "example_right"]],
+    "terminator": [["example_left", "example_right"]]
+  },
+  "antibiotic_resistances": [
+    {
+      "id": "AmpR",
+      "sequence": "cgcggaacccctatttgtttatttttctaaatacattcaaatatgtatccgctcatgagacaataaccctgataaatgcttcaataatattgaaaaaggaagagtatgagtattcaacatttccgtgtcgcccttattcccttttttgcggcattttgccttcctgtttttgctcacccagaaacgctggtgaaagtaaaagatgctgaagatcagttgggtgcacgagtgggttacatcgaactggatctcaacagcggtaagatccttgagagttttcgccccgaagaacgttttccaatgatgagcacttttaaagttctgctatgtggcgcggtattatcccgtattgacgccgggcaagagcaactcggtcgccgcatacactattctcagaatgacttggttgagtactcaccagtcacagaaaagcatcttacggatggcatgacagtaagagaattatgcagtgctgccataaccatgagtgataacactgcggccaacttacttctgacaacgatcggaggaccgaaggagctaaccgcttttttgcacaacatgggggatcatgtaactcgccttgatcgttgggaaccggagctgaatgaagccataccaaacgacgagcgtgacaccacgatgcctgtagcaatggcaacaacgttgcgcaaactattaactggcgaactacttactctagcttcccggcaacaattaatagactggatggaggcggataaagttgcaggaccacttctgcgctcggcccttccggctggctggtttattgctgataaatctggagccggtgagcgtgggtcgcgcggtatcattgcagcactggggccagatggtaagccctcccgtatcgtagttatctacacgacggggagtcaggcaactatggatgaacgaaatagacagatcgctgagataggtgcctcactgattaagcattggtaa",
+      "name": "Ampicillin Resistance",
+      "keywords": ["amp"]
+    }
+  ],
+  "origins_of_replication": [
+    {
+      "id": "KanR",
+      "sequence": "T",
+      "name": "Kanamycin Resistance",
+      "keywords": ["example origin annotation"]
+    }
+  ]
+}
