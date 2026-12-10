@@ -1,0 +1,448 @@
+{
+  "schema_version": "2.0",
+  "metadata": null,
+  "evidence_report": "ingestion_report.md",
+  "plasmid_count": 88,
+  "plasmids": [
+    {
+      "id": "B0015_DE",
+      "source_record": "B0015_DE.gbk",
+      "components": []
+    },
+    {
+      "id": "B0015_DF",
+      "source_record": "B0015_DF.gbk",
+      "components": []
+    },
+    {
+      "id": "B0015_DG",
+      "source_record": "B0015_DG.gbk",
+      "components": []
+    },
+    {
+      "id": "B0015_DH",
+      "source_record": "B0015_DH.gbk",
+      "components": []
+    },
+    {
+      "id": "B0032m_BC",
+      "source_record": "B0032m_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "B0033m_BC",
+      "source_record": "B0033m_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "B0034m_BC",
+      "source_record": "B0034m_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "BCD12_BC",
+      "source_record": "BCD12_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "BCD2_BC",
+      "source_record": "BCD2_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "BCD8_BC",
+      "source_record": "BCD8_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "C0012m (lacI)_CD",
+      "source_record": "C0012m (lacI)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "C0040 (tetR)_CD",
+      "source_record": "C0040 (tetR)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "C0062 (luxR)_CD",
+      "source_record": "C0062 (luxR)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "C0080 (araC)_CD",
+      "source_record": "C0080 (araC)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA",
+      "source_record": "DVA.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_AB",
+      "source_record": "DVA_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_AE",
+      "source_record": "DVA_AE.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_AF",
+      "source_record": "DVA_AF.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_AG",
+      "source_record": "DVA_AG.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_AH",
+      "source_record": "DVA_AH.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_BC",
+      "source_record": "DVA_BC.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_CD",
+      "source_record": "DVA_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_DE",
+      "source_record": "DVA_DE.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_DF",
+      "source_record": "DVA_DF.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_DG",
+      "source_record": "DVA_DG.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_DH",
+      "source_record": "DVA_DH.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_EB",
+      "source_record": "DVA_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_EF",
+      "source_record": "DVA_EF.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_EG",
+      "source_record": "DVA_EG.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_EH",
+      "source_record": "DVA_EH.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_FB",
+      "source_record": "DVA_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "DVA_GB",
+      "source_record": "DVA_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "DVK_FG",
+      "source_record": "DVK_FG.gbk",
+      "components": []
+    },
+    {
+      "id": "E0030 (YFP)_CD",
+      "source_record": "E0030 (YFP)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "E0040m (GFP)_CD",
+      "source_record": "E0040m (GFP)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "E1010m (RFP)_CD",
+      "source_record": "E1010m (RFP)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "I13453 (pBAD)_AB",
+      "source_record": "I13453 (pBAD)_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "I13453 (pBAD)_EB",
+      "source_record": "I13453 (pBAD)_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "I13453 (pBAD)_FB",
+      "source_record": "I13453 (pBAD)_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "I13453 (pBAD)_GB",
+      "source_record": "I13453 (pBAD)_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23100_AB",
+      "source_record": "J23100_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23100_EB",
+      "source_record": "J23100_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23100_FB",
+      "source_record": "J23100_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23100_GB",
+      "source_record": "J23100_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23102_AB",
+      "source_record": "J23102_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23102_EB",
+      "source_record": "J23102_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23102_FB",
+      "source_record": "J23102_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23102_GB",
+      "source_record": "J23102_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23103_AB",
+      "source_record": "J23103_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23103_EB",
+      "source_record": "J23103_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23103_FB",
+      "source_record": "J23103_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23103_GB",
+      "source_record": "J23103_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23106_AB",
+      "source_record": "J23106_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23106_EB",
+      "source_record": "J23106_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23106_FB",
+      "source_record": "J23106_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23106_GB",
+      "source_record": "J23106_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23107_AB",
+      "source_record": "J23107_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23107_EB",
+      "source_record": "J23107_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23107_FB",
+      "source_record": "J23107_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23107_GB",
+      "source_record": "J23107_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23116_AB",
+      "source_record": "J23116_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23116_EB",
+      "source_record": "J23116_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23116_FB",
+      "source_record": "J23116_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "J23116_GB",
+      "source_record": "J23116_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0010 (pLacI)_AB",
+      "source_record": "R0010 (pLacI)_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0010 (pLacI)_EB",
+      "source_record": "R0010 (pLacI)_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0010 (pLacI)_FB",
+      "source_record": "R0010 (pLacI)_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0010 (pLacI)_GB",
+      "source_record": "R0010 (pLacI)_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0040 (pTet)_AB",
+      "source_record": "R0040 (pTet)_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0040 (pTet)_EB",
+      "source_record": "R0040 (pTet)_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0040 (pTet)_FB",
+      "source_record": "R0040 (pTet)_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0040 (pTet)_GB",
+      "source_record": "R0040 (pTet)_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0063 (pLuxR-pR)_AB",
+      "source_record": "R0063 (pLuxR-pR)_AB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0063 (pLuxR-pR)_EB",
+      "source_record": "R0063 (pLuxR-pR)_EB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0063 (pLuxR-pR)_FB",
+      "source_record": "R0063 (pLuxR-pR)_FB.gbk",
+      "components": []
+    },
+    {
+      "id": "R0063 (pLuxR-pR)_GB",
+      "source_record": "R0063 (pLuxR-pR)_GB.gbk",
+      "components": []
+    },
+    {
+      "id": "cre_CD",
+      "source_record": "cre_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "eBFP2 (eBFP2)_CD",
+      "source_record": "eBFP2 (eBFP2)_CD.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Gm_AE",
+      "source_record": "pJ02B2Gm_AE.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Gm_EF",
+      "source_record": "pJ02B2Gm_EF.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Gm_EF_kan",
+      "source_record": "pJ02B2Gm_EF_kan.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Gm_Rm_AF",
+      "source_record": "pJ02B2Gm_Rm_AF.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Rm_AE",
+      "source_record": "pJ02B2Rm_AE.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Rm_AE_kan",
+      "source_record": "pJ02B2Rm_AE_kan.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Rm_EF",
+      "source_record": "pJ02B2Rm_EF.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Rm_EF_kan",
+      "source_record": "pJ02B2Rm_EF_kan.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Rm_Gm_AF",
+      "source_record": "pJ02B2Rm_Gm_AF.gbk",
+      "components": []
+    },
+    {
+      "id": "pJ02B2Rm_Gm_AF_kan",
+      "source_record": "pJ02B2Rm_Gm_AF_kan.gbk",
+      "components": []
+    }
+  ]
+}

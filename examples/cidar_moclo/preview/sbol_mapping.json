@@ -1,0 +1,12 @@
+{
+  "antibiotic_resistances": "https://identifiers.org/NCIT:C17449",
+  "backbone": "https://identifiers.org/SO:0000755",
+  "coding_sequence": "https://identifiers.org/SO:0000316",
+  "fusion_site": "https://identifiers.org/SO:0001953",
+  "origins_of_replication": "https://identifiers.org/SO:0000296",
+  "plasmid": "https://identifiers.org/SO:0000637",
+  "promoter": "https://identifiers.org/SO:0000167",
+  "restriction_recognition_site": "https://identifiers.org/SO:0001687",
+  "ribosome_binding_site": "https://identifiers.org/SO:0000139",
+  "terminator": "https://identifiers.org/SO:0000141"
+}
